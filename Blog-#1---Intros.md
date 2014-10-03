@@ -7,9 +7,9 @@ Hello, and welcome to the project of Team Wildcats!
 <p><img src="https://github.com/daphnak/WildCats/blob/master/images/jimmy.jpg" width="200px" alt="Jimmy"/></p>
 <p>amazing fun facts about jimmy</p>
 <p><img src="https://github.com/daphnak/WildCats/blob/master/images/vivek.jpg" width="200px" alt="Vivek"/></p>
-<p>amazing fun facts about vivek</p>
+<p>I'm Vivek Paramasivam, a graduating senior in Computer Engineering. From Fall 2012 to Spring 2013, I interned at the Robotics and State Estimation Lab, working with Cynthia Matuszek on various tasks. During my time there I learned the basics of ROS, learned to use Weka, and got a feel for what research is like. Thus past summer, I worked at Hulu, and am continuing to work there part time this quarter. I'll be coming back to the UW after I graduate to complete my Master's degree in Computer Science.</p>
 
-# Our ideas so far:
+# Our favorite ideas so far:
 * Mobile printer: shared office or lab printer brings your documents to you
-* Mobile projector: 
+* Mobile projector: A projector mounted on a turtle bot which can be used to transform hallways and rooms into much more interative and interesting spaces. A big problem will be the fact that most projectors require a power outlet to function. We would need to see if there are any which can work off of a battery/USB power source.
 * Mobile monitor:
