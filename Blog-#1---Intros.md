@@ -16,4 +16,5 @@ Hello, and welcome to the project of Team Wildcats!
 * Mobile garbage: it stays out of the way until you need it
 
 # Screenshot from Lab 2:
-We're still working on that - stay tuned!
+<p><img src="https://github.com/daphnak/WildCats/blob/master/images/lab2.png" height=200></p>
+<p>Here you can see our simulated TurtleRoomba. It moves in a straight line until it bumps into something, at which point it will reverse slightly and turn, then keep going forward.</p>
