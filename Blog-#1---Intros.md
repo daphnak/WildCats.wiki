@@ -13,7 +13,7 @@ Hello, and welcome to the project of Team Wildcats!
 * Mobile printer: shared office or lab printer brings your documents to you
 * Mobile projector: A projector mounted on a turtle bot which can be used to transform hallways and rooms into much more interative and interesting spaces. A big problem will be the fact that most projectors require a power outlet to function. We would need to see if there are any which can work off of a battery/USB power source.
 * Mobile bed: a bed robot that navigates to the destination so that people can sleep until they get to the destination.
-* Mobile garbage: it stays out of the way until you need it
+* Mobile garbage can: it stays out of the way until you need it
 
 # Screenshot from Lab 2:
 <p><img src="https://github.com/daphnak/WildCats/blob/master/images/lab2.png" height=200></p>
