@@ -11,4 +11,4 @@ Activated by voice commands ("OK can!"), the WildCat Refuse Receptacle Robot (tm
 <p><img src="https://github.com/daphnak/WildCats/blob/master/images/storyboard.jpg" ></p>
 
 # Homing Beacon Bot
-To flex our bot-coding muscles, we wrote some code to get softshell the turtlebot to roll over to the nearest object it senses, turning if necessary. There is some serious latency in the demo below, which we are working on fixing, but as you can see, it moves forwards and turns, albeit very slowly.
+To flex our bot-coding muscles, we wrote some code to get softshell the turtlebot to roll over to the nearest object it senses, turning if necessary. There is some serious latency in the demo below, which we are working on fixing, but as you can see, it moves forwards and turns, albeit very slowly. Download the vid at [this link](https://github.com/daphnak/WildCats/blob/master/videos/lab4_spedup.mp4).
