@@ -1,0 +1,4 @@
+# Fiducial Tracking
+Before we wrote any code that tracked people, we used [fiducial markers](http://en.wikipedia.org/wiki/Fiducial_marker) to simulate a person in order to demonstrate the kind of behavior our robot could display given it was tracking something or someone. We wrote a script that would send the robot to a fiducial marker, but this turned out to be so trivial that we decided to instead show it moving towards a moving target. Here Vivek has attached a fiducial to his leg, to really simulate how the fiducial are a stand-in for full-blown human detection.
+
+<iframe width="560" height="315" src="//www.youtube.com/embed/PxT1Vm_jXqw" frameborder="0" allowfullscreen></iframe>
