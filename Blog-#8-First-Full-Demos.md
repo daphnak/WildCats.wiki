@@ -3,4 +3,4 @@ The WildCat is now functional! [Here](http://youtu.be/N1cTtO3Ku4o) is a video of
 
 There are still improvements we plan on making, but overall we are very happy with the progress we've made and how the WildCat has come.
 
-<sub>*We realized after filming that the music in this video doesn't really come out in the video, likely because it's coming from behind the actors instead of near the camera - but it's there, we promise!</sub>
+<sub>*We realized after filming that the music in the background doesn't really come out in the video, likely because it's coming from behind the actors instead of near the camera - but it's there, we promise!</sub>
