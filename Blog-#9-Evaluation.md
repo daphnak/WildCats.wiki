@@ -1,7 +1,7 @@
 #Functional
-*How long does it take for system to recognize that someone has trash to pick up.
-*How much area does it cover?
-*How much time does it take to get to the goal?
+* How long does it take for system to recognize that someone has trash to pick up.
+* How much area does it cover?
+* How much time does it take to get to the goal?
 	:Time from "Navigating to goal" to "Waiting for Trash"\
 
 We want our system to navigate the Trash bot to within arm's reach of the person who indicated it to come over.
@@ -25,14 +25,14 @@ We also measure the amount of time it takes for the robot to navigate to the use
 #UX
 ###Goals
 We want our system to be usable by the user the first time they use it, given instructions. 
-*The user should feel that their commands are being registered and that the system is snappy and responsive.
-*The user should feel that the system is useful once they are seated some distance away from the trash can.
-*The user should feel that the system more convenient than walking over to a trash can in all cases where the user is more than some threshold away from the trash can.
+* The user should feel that their commands are being registered and that the system is snappy and responsive.
+* The user should feel that the system is useful once they are seated some distance away from the trash can.
+* The user should feel that the system more convenient than walking over to a trash can in all cases where the user is more than some threshold away from the trash can.
 
 ###Ideas to Evaluate
-*How does the user know that the robot is waiting for a pose?
-*How quickly can a new user learn to use the system?
-*How far away from the trash can would you have to be to use Trashbot instead of just walking over to throw away your trash?
+* How does the user know that the robot is waiting for a pose?
+* How quickly can a new user learn to use the system?
+* How far away from the trash can would you have to be to use Trashbot instead of just walking over to throw away your trash?
 
 ###Protocol
 1. A user calibrates their body with the skeleton tracker and sits down at a desk about five feet away from the kinect.
@@ -45,11 +45,11 @@ Repeat steps 1-3 twice more, once at 10 feet away, and once at 15 feet away. Hav
 After performing all the trials, the user answers the questionnaire below. Additionally, we make a record of any times when the user seems frustrated or confused by the system.
 
 ####Questionnaire (All rating-based questions are on a Likert scale)
-*I like using Trashbot. [Rate on a scale of 1-5]
-*Interacting with the Trashbot system feels natural. [Rate 1-5]
-*Trashbot is useful. [Rate 1-5]
-*The amount of time it takes to use the Trashbot system is reasonable [Rate 1-5]
-*If you were four feet away from the trash can, would you use the Trashbot system to throw away your trash? Why?
-*If you were twenty feet from the trash can, would you use the Trashbot system to throw away your trash? Why?
-*If the trash can were in a different room, would you use the Trashbot system to throw away your trash? Why?
-*If the Trashbot system were twice as fast, would it make you more likely to use the system?
+* I like using Trashbot. [Rate on a scale of 1-5]
+* Interacting with the Trashbot system feels natural. [Rate 1-5]
+* Trashbot is useful. [Rate 1-5]
+* The amount of time it takes to use the Trashbot system is reasonable [Rate 1-5]
+* If you were four feet away from the trash can, would you use the Trashbot system to throw away your trash? Why?
+* If you were twenty feet from the trash can, would you use the Trashbot system to throw away your trash? Why?
+* If the trash can were in a different room, would you use the Trashbot system to throw away your trash? Why?
+* If the Trashbot system were twice as fast, would it make you more likely to use the system?
