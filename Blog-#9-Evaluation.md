@@ -22,7 +22,7 @@ We measure the amount of time it takes for the user to register their location w
 We also measure the amount of time it takes for the robot to navigate to the user by timing from the moment the robot starts navigating to the moment the robot is near enough to the user for the user to throw away their trash.
 	T(start navigating to close enough)
 
-#UX
+#Usability and UX
 ###Goals
 We want our system to be usable by the user the first time they use it, given instructions. 
 * The user should feel that their commands are being registered and that the system is snappy and responsive.
