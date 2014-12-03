@@ -6,12 +6,20 @@ We want our system to be able to recover from failure in navigation.
 ###Protocol
 1. A user calibrates their body with the skeleton tracker and sits down at a desk in the center of the field of view, in view of the external Kinect. They request the Trashbot to come over to them by verbal, then gestural command. When the robot arrives, they throw the trash away, and command the robot to leave. 
 2. Repeat step one four more times.
-3. Additionally, we test the area of detection of the Kinect by repeating steps one and two four different desks around the room. For each of those, take a note if the person's location is unable to be detecte by the system
 
 ###Measurements
-We measure the amount of time it takes for the user to register their location with the system by timing from the moment the user begins saying "okay-wildcat" to the time it takes for the robot to start navigating. (time from "okay-wildcat" to start navigating)
+We time three different intervals:
+* **T1**, time from user first issuing a voice command to the robot starting to navigate
+* **T2**, time from the robot starting to navigate to the robot arriving near enough so the user can use the trash can
+* **T3**,time from the user issuing voice command for the robot to leave to the robot arriving back at its base
 
-We also measure the amount of time it takes for the robot to navigate to the user by timing from the moment the robot starts navigating to the moment the robot is near enough to the user for the user to throw away their trash. (time from start navigating to close enough)
+###Sample Results
+We carried out this test twice, making improvements after the first and testing their effect. Here is the first set of results:
+
+
+We saw that T3 was unacceptably high overall, and had an incredibly bad outlier. We made some technical changes to attempt to overcome this, and got the results below:
+
+T2 and T3 both had noticeable improvement, and there were no spikes of awfulness. Overall, we were pleased with the results because the only interval that requires user attention, T1, was quite short on average, and the others were acceptable as well.
 
 #Usability and UX
 ###Goals
