@@ -11,13 +11,14 @@ We want our system to be able to recover from failure in navigation.
 We time three different intervals:
 * **T1**, time from user first issuing a voice command to the robot starting to navigate
 * **T2**, time from the robot starting to navigate to the robot arriving near enough so the user can use the trash can
-* **T3**,time from the user issuing voice command for the robot to leave to the robot arriving back at its base
+* **T3**, time from the user issuing voice command for the robot to leave to the robot arriving back at its base
 
 ###Sample Results
 We carried out this test twice, making improvements after the first and testing their effect. Here is the first set of results:
-
+![](https://raw.githubusercontent.com/daphnak/WildCats/master/images/pre-chart.png)
 
 We saw that T3 was unacceptably high overall, and had an incredibly bad outlier. We made some technical changes to attempt to overcome this, and got the results below:
+![](https://raw.githubusercontent.com/daphnak/WildCats/master/images/post-chart.png)
 
 T2 and T3 both had noticeable improvement, and there were no spikes of awfulness. Overall, we were pleased with the results because the only interval that requires user attention, T1, was quite short on average, and the others were acceptable as well.
 
