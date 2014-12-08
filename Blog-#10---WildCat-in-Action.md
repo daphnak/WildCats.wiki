@@ -1,0 +1,5 @@
+Garbage cans are an office necessity, but having a trash can by each desk is not idea because they have to be emptied frequently and can have bad odors. On the other hand, a having a single common trash can requires users to leave their desks. A trash can which could travel to a user who calls it over, navigating around obstacles, would improve productivity and reduce the work it takes to take out the trash as well. 
+
+Using technologies which include the Microsoft Kinect, Robot Operating System, and the Willow Garage Turtlebot, in addition to libraries such as the ROS Navigation Stack, Openni skeleton tracking, and pocketsphinx, we designed, implemented, tested, and refined a solution to the above problem. Our Wildcat robot is a system which uses a turtlebot in conjunction with an external room-mounted Kinect to autonomously navigate a mobile trash can to any user who indicates a need to throw away trash using verbal and gestural commands.
+
+You can watch a video of our system [here](http://youtu.be/HP5yZr_3dRA).
