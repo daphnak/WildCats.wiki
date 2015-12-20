@@ -7,7 +7,7 @@ Hello, and welcome to the project of Team Wildcats!
 <p><img src="https://github.com/daphnak/WildCats/blob/master/images/jimmy.jpg" width="200px" alt="Jimmy"/></p>
 <p>I am Jiaming Chen. I am a senior in CS. Fun Facts: I like running, biking, and reading.</p>
 <p><img src="https://github.com/daphnak/WildCats/blob/master/images/vivek.jpg" width="200px" alt="Vivek"/></p>
-<p>I'm Vivek Paramasivam, a graduating senior in Computer Engineering. From Fall 2012 to Spring 2013, I interned at the Robotics and State Estimation Lab, working with Cynthia Matuszek on various tasks. During my time there I learned the basics of ROS, learned to use Weka, and got a feel for what research is like. Thus past summer, I worked at Hulu, and am continuing to work there part time this quarter. I'll be coming back to the UW after I graduate to complete my Master's degree in Computer Science.</p>
+<p>I'm Vivek Paramasivam, a graduating senior in Computer Engineering. From Fall 2012 to Spring 2013, I interned at the Robotics and State Estimation Lab, working with Cynthia Matuszek on various tasks. During my time there I learned the basics of ROS, learned to use Weka, and got a feel for what research is like. This past summer, I worked at Hulu, and am continuing to work there part time this quarter. I'll be coming back to the UW after I graduate to complete my Master's degree in Computer Science.</p>
 
 # Our favorite ideas so far:
 * Mobile printer: shared office or lab printer brings your documents to you
